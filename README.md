@@ -1,5 +1,3 @@
-<div align="center">
-
 # MUHAMMAD HUSSAM MALIK
 
 ### Senior Full-Stack Developer | AI-Assisted Developer | Reverse Engineering Specialist | UI/UX Designer | QA / Test Engineer | Project Manager
@@ -638,6 +636,8 @@ I am open to freelance, part-time and full-time opportunities involving software
 
 ---
 
+<div align="center">
+
 ### 📊 GitHub Statistics
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=mhussammalik-ai&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Statistics" />
@@ -658,4 +658,4 @@ I am open to freelance, part-time and full-time opportunities involving software
 
 © All Rights Reserved.
 
-</div>
+</div>\
