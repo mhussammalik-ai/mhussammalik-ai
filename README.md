@@ -706,13 +706,7 @@ I am open to freelance, part-time and full-time opportunities involving software
 
 ### 📊 GitHub Statistics
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mhussammalik-ai&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhussammalik-ai&theme=dark&hide_border=false&layout=compact&langs_count=8" alt="Most Used Languages" />
-
-<img src="https://streak-stats.demolab.com/?user=mhussammalik-ai&theme=dark&hide_border=false" alt="GitHub Contribution Streak" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=mhussammalik-ai&theme=dark&no-frame=false&margin-w=8&row=1" alt="GitHub Trophies" />
 
 ---
 
