@@ -1,3 +1,5 @@
+<div align="center">
+
 # MUHAMMAD HUSSAM MALIK
 
 ### Senior Full-Stack Developer | AI-Assisted Developer | Reverse Engineering Specialist | UI/UX Designer | QA / Test Engineer | Project Manager
@@ -635,8 +637,6 @@ I am open to freelance, part-time and full-time opportunities involving software
 [![Email](https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussammalik@gmail.com)
 
 ---
-
-<div align="center">
 
 ### 📊 GitHub Statistics
 
