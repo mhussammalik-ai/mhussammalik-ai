@@ -1,4 +1,4 @@
-# Muhammad Hussam Malik
+# MUHAMMAD HUSSAM MALIK
 
 ### Senior Full-Stack Developer | AI-Assisted Developer | Reverse Engineering Specialist | UI/UX Designer | QA / Test Engineer | Project Manager
 
@@ -52,6 +52,7 @@ Project experience includes independently developed applications, international 
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ### Frontend Development
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -76,10 +77,13 @@ Project experience includes independently developed applications, international 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![H2](https://img.shields.io/badge/H2_Database-0000BB?style=flat-square)
+![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=flat-square&logo=phpmyadmin&logoColor=white)
 
 ### Artificial Intelligence & Computer Vision
 ![AI](https://img.shields.io/badge/AI_Development-412991?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-6C5CE7?style=flat-square)
+![Chatbots](https://img.shields.io/badge/Chatbots-4B0082?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8n-00FFFF?style=flat-square)
@@ -87,12 +91,14 @@ Project experience includes independently developed applications, international 
 ![Retell AI](https://img.shields.io/badge/Retell_AI-FF4F00?style=flat-square)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square)
 ![Edge AI](https://img.shields.io/badge/Edge_AI-FF6F00?style=flat-square)
+![AI Image Generation](https://img.shields.io/badge/AI_Image_Generation-6C5CE7?style=flat-square)
 
 ### Quality Assurance & Reverse Engineering
 ![QA](https://img.shields.io/badge/Quality_Assurance-0052CC?style=flat-square)
 ![Manual Testing](https://img.shields.io/badge/Manual_Testing-1565C0?style=flat-square)
 ![Functional Testing](https://img.shields.io/badge/Functional_Testing-1976D2?style=flat-square)
 ![Responsive Testing](https://img.shields.io/badge/Responsive_Testing-1E88E5?style=flat-square)
+![Usability Testing](https://img.shields.io/badge/Usability_Testing-1E88E5?style=flat-square)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=flat-square&logo=jasmine&logoColor=white)
 ![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-333333?style=flat-square)
@@ -102,16 +108,20 @@ Project experience includes independently developed applications, international 
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
+![Social Media](https://img.shields.io/badge/Social_Media_Management-1877F2?style=flat-square)
 
-### Tools & Deployment
+### Tools, Deployment & Environments
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=apachefriends&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Multisim](https://img.shields.io/badge/NI_Multisim-00A650?style=flat-square)
+![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
 ---
 
@@ -175,7 +185,7 @@ Project experience includes independently developed applications, international 
 | International Portfolio & Perfume Websites | Individual Client Work | Web Deployment, Hosting |
 | International News API Website | Frontend Developer | HTML, CSS, JavaScript, REST APIs |
 | Haul N Move — Nationwide Logistics | Client Developer | Web Technologies |
-| Dental Clinic Management System | Full-Stack Developer | PHP, MySQL |
+| Dental Clinic Management System | Full-Stack Developer | PHP, MySQL, phpMyAdmin |
 | Cambridge Hospital USA | Frontend Developer | HTML, CSS, JavaScript |
 | Stationery & Printing Website | Full-Stack Developer | HTML, CSS, JavaScript, WhatsApp Integration |
 
@@ -227,7 +237,7 @@ Project experience includes independently developed applications, international 
 
 ### 4. Practice Web & Phone Simulator
 
-**Technologies:** React 19, Vite, Tailwind CSS, Zustand, JavaScript, Web Speech API
+**Technologies:** React 19, Vite, Tailwind CSS, Zustand, Lucide React, JavaScript, Web Speech API
 
 - Developed an interactive smartphone simulator for digital literacy.
 - Created simulated WhatsApp, Meezan Bank, Instagram and Facebook applications.
@@ -268,13 +278,19 @@ Project experience includes independently developed applications, international 
 - Explored automated calling and conversational response workflows.
 - Designed interactions covering professional experience, education and projects.
 
-### 8. AI Text Checker & Enterprise Humanizer
+### 8. Chatbot Integration & Text Generation
+
+- Explored chatbot integration and conversational application development.
+- Implemented context-based question-answering concepts.
+- Investigated AI-generated responses and information-based conversational workflows.
+
+### 9. AI Text Checker & Enterprise Humanizer
 
 - Developed an AI text analysis and humanization application concept.
 - Explored text checking, rewriting and readability improvements.
 - Investigated writing-quality analysis and text-processing workflows.
 
-### 9. Inventory Management System
+### 10. Inventory Management System
 
 **Technologies:** PHP, Laravel, SQLite, Blade Templates, HTML5, CSS3, JavaScript
 
@@ -285,7 +301,7 @@ Project experience includes independently developed applications, international 
 - Implemented purchase prices, selling prices and stock monitoring.
 - Developed low-stock indicators and inventory reporting.
 
-### 10. University Event Management System
+### 11. University Event Management System
 
 **Technologies:** Spring Boot 3, Java 21, React, Vite, MySQL
 
@@ -311,6 +327,7 @@ Project experience includes independently developed applications, international 
 - jQuery To-Do Manager.
 - Interactive JavaScript Playground.
 - Professional JavaScript Demo.
+- JavaScript Alert Projects.
 - Multiplication Table.
 - Objects & Array Project.
 - Dual Interactive Page.
@@ -320,8 +337,9 @@ Project experience includes independently developed applications, international 
 - University Scholarship Eligibility & Performance System — C++.
 - Bank Management System — C++.
 - C Language Project — C.
-- Scientific Calculator.
-- Simple Calculator.
+- Scientific Calculator — HTML, CSS.
+- Simple Calculator — HTML.
+- LAB-8-12.
 
 ### Game Development
 - Code Quest RPG — C++.
@@ -585,10 +603,10 @@ Course areas:
 | Category | Technologies |
 |---|---|
 | Development Environments | Visual Studio Code, Dev-C++, Apache, XAMPP, npm |
-| Programming | C, C++, Java 21, JavaScript, PHP |
+| Programming | C, C++, Java 21, JavaScript, PHP, Python |
 | Frontend | React, Vite, Bootstrap, Tailwind CSS, jQuery, Three.js |
 | Backend | Node.js, FastAPI, Laravel, Spring Boot |
-| Databases | MySQL, MongoDB, SQLite, H2 |
+| Databases | MySQL, MongoDB, SQLite, H2, phpMyAdmin |
 | AI & Computer Vision | Gemini, Groq, Roboflow, Retell AI, YOLOv8n |
 | Version Control | Git, GitHub |
 | Deployment | Docker, Netlify, Cloudflare, Vercel |
