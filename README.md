@@ -1,3 +1,5 @@
+<div align="center">
+
 # MUHAMMAD HUSSAM MALIK
 
 ### Senior Full-Stack Developer | AI-Assisted Developer | Reverse Engineering Specialist | UI/UX Designer | QA / Test Engineer | Project Manager
@@ -13,6 +15,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=mhussammalik-ai&label=Profile%20Views&color=22d3ee&style=for-the-badge)
 
 **Availability:** Freelance · Part-Time · Full-Time Opportunities
+
+</div>
 
 ---
 
@@ -30,6 +34,8 @@ Project experience includes independently developed applications, international 
 
 ---
 
+<div align="center">
+
 ## 📊 Professional Overview
 
 | Category | Achievement |
@@ -42,11 +48,16 @@ Project experience includes independently developed applications, international 
 | Great Learning Courses | 6 |
 | GitHub Achievements | 3 |
 
+</div>
+
 ---
 
 ## 🛠️ Technical Skills
 
+<div align="center">
+
 ### Programming Languages
+
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -55,6 +66,7 @@ Project experience includes independently developed applications, international 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ### Frontend Development
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -65,6 +77,7 @@ Project experience includes independently developed applications, international 
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
 ### Backend Development
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
@@ -73,6 +86,7 @@ Project experience includes independently developed applications, international 
 ![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
 
 ### Databases
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -80,6 +94,7 @@ Project experience includes independently developed applications, international 
 ![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=flat-square&logo=phpmyadmin&logoColor=white)
 
 ### Artificial Intelligence & Computer Vision
+
 ![AI](https://img.shields.io/badge/AI_Development-412991?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/AI_Agents-6C5CE7?style=flat-square)
@@ -94,6 +109,7 @@ Project experience includes independently developed applications, international 
 ![AI Image Generation](https://img.shields.io/badge/AI_Image_Generation-6C5CE7?style=flat-square)
 
 ### Quality Assurance & Reverse Engineering
+
 ![QA](https://img.shields.io/badge/Quality_Assurance-0052CC?style=flat-square)
 ![Manual Testing](https://img.shields.io/badge/Manual_Testing-1565C0?style=flat-square)
 ![Functional Testing](https://img.shields.io/badge/Functional_Testing-1976D2?style=flat-square)
@@ -104,6 +120,7 @@ Project experience includes independently developed applications, international 
 ![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-333333?style=flat-square)
 
 ### UI/UX, Graphic Design & Digital Marketing
+
 ![UI/UX](https://img.shields.io/badge/UI%2FUX_Design-FF61F6?style=flat-square)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
@@ -111,6 +128,7 @@ Project experience includes independently developed applications, international 
 ![Social Media](https://img.shields.io/badge/Social_Media_Management-1877F2?style=flat-square)
 
 ### Tools, Deployment & Environments
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -123,9 +141,13 @@ Project experience includes independently developed applications, international 
 ![Multisim](https://img.shields.io/badge/NI_Multisim-00A650?style=flat-square)
 ![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
+</div>
+
 ---
 
 ## 💼 Professional Experience
+
+<div align="center">
 
 | Position | Organization | Duration |
 |---|---|---|
@@ -136,6 +158,8 @@ Project experience includes independently developed applications, international 
 | Vibe Coder / AI-Assisted Developer | Independent Development | Jan 2025 – Present |
 | QA / Test Engineer and Project Manager | Freelance / Self-Employed | Dec 2025 – Present |
 | AI Graphic Designer | Freelance / Self-Employed | Sep 2026 – Present |
+
+</div>
 
 ### Key Responsibilities
 
@@ -153,6 +177,7 @@ Project experience includes independently developed applications, international 
 ## 🏢 Institutional Engagements & Professional Memberships
 
 ### HA Developers
+
 **Selected Team Member | 30 November 2026 – Present**
 
 - Participated in an interview covering technical skills, development experience and professional interests.
@@ -161,6 +186,7 @@ Project experience includes independently developed applications, international 
 - Joined the professional technology and development community.
 
 ### Al-Kawthar University — IT Department
+
 **Selected Website Development Contributor | July – September 2026**
 
 **Project:** University Website Restructuring  
@@ -177,6 +203,8 @@ Project experience includes independently developed applications, international 
 
 ## 🏗️ Client, Institutional & Collaborative Projects
 
+<div align="center">
+
 | Project | Role | Technologies |
 |---|---|---|
 | Midwest Supplies LLC | Full-Stack Developer | Node.js, Nodemailer, Zoho Mail, Cloudflare |
@@ -188,6 +216,8 @@ Project experience includes independently developed applications, international 
 | Dental Clinic Management System | Full-Stack Developer | PHP, MySQL, phpMyAdmin |
 | Cambridge Hospital USA | Frontend Developer | HTML, CSS, JavaScript |
 | Stationery & Printing Website | Full-Stack Developer | HTML, CSS, JavaScript, WhatsApp Integration |
+
+</div>
 
 ---
 
@@ -315,6 +345,7 @@ Project experience includes independently developed applications, international 
 ## 📚 Additional Project Portfolio
 
 ### Web Applications & Full-Stack Development
+
 - Basic CRUD Application — PHP, Laravel, SQLite.
 - Student Management System.
 - My School Admission System.
@@ -333,6 +364,7 @@ Project experience includes independently developed applications, international 
 - Dual Interactive Page.
 
 ### Programming Projects
+
 - Student Grade Management System — C++.
 - University Scholarship Eligibility & Performance System — C++.
 - Bank Management System — C++.
@@ -342,6 +374,7 @@ Project experience includes independently developed applications, international 
 - LAB-8-12.
 
 ### Game Development
+
 - Code Quest RPG — C++.
 - RPG Battle Game.
 - Ultimate Gaming Platform.
@@ -349,6 +382,7 @@ Project experience includes independently developed applications, international 
 - MAD DEVS Chaos Simulator.
 
 ### Website Clones & Frontend Replications
+
 - Personal Loan Website Clone.
 - Foil3 Website Clone.
 - Delicious Bites Website Clone.
@@ -363,6 +397,7 @@ Project experience includes independently developed applications, international 
 - Facebook Login Interface Clone.
 
 ### UI/UX Design & Frontend Experiments
+
 - NayaPay Interface Mockup.
 - Loan Interface Mockup.
 - Google Meet Waiting Screen.
@@ -381,13 +416,16 @@ Project experience includes independently developed applications, international 
 - MACROBOX — Interactive Meal-Box Builder, Nutrition Calculator and E-Commerce UI.
 
 ### Digital Publications
+
 - Ramadan 2026 Flipping Book — Pakistan.
 
 ### Applied Physics & Space Technology
+
 - ION-I2 Live Assembly View — Group Project.
 - Ion Thruster Engine — Individual Applied Physics Project.
 
 ### GitHub Documentation
+
 - GitHub-Achievements-main — GitHub profile achievement documentation.
 
 ---
@@ -433,6 +471,8 @@ Project experience includes independently developed applications, international 
 
 ## 🎓 Education
 
+<div align="center">
+
 | Institution | Qualification | Duration | Result |
 |---|---|---|---|
 | Al-Kawthar University | BS Computer Science | 2025–2029 | CGPA 2.30 |
@@ -440,6 +480,8 @@ Project experience includes independently developed applications, international 
 | St. Patrick's College | Intermediate — Pre-Engineering | 2023–2025 | 847/1100 · 77% · A |
 | St. Patrick's High School | SSC — Electronics | 2021–2023 | 939/1350 · 70% · B |
 | Beaconhouse School System | Primary Education | 2008–2021 | — |
+
+</div>
 
 **Al-Kawthar University Academic Record**
 - Semester 1 GPA: 2.55
@@ -458,6 +500,8 @@ Project experience includes independently developed applications, international 
 
 ### Cisco Networking Academy
 
+<div align="center">
+
 **Completed Professional Certificates**
 
 | Certificate | Completion Date | Duration |
@@ -467,7 +511,10 @@ Project experience includes independently developed applications, international 
 
 **Total:** 2 Completed Certificates · 16 Training Hours.
 
+</div>
+
 Additional course areas:
+
 - Introduction to Modern AI.
 - Optimizing Generative AI.
 - AI Power User Launchpad.
@@ -481,6 +528,7 @@ Additional course areas:
 **Year:** 2026
 
 Course areas:
+
 - Artificial Intelligence.
 - Data Science.
 - Cybersecurity.
@@ -501,9 +549,11 @@ Course areas:
 - Introduction to Claude Opus.
 
 ### OPEN MOOC Network
+
 - English for Business and Entrepreneurship — 2025.
 
 ### Workshops & Additional Development
+
 - Public Speaking Workshop — 2026.
 - Debate Competition — Aptech Computer Education, 2026.
 - AI for Beginners: Prompt Engineering — Aptech Institute, 2026.
@@ -515,6 +565,7 @@ Course areas:
 ### Coding Competitions
 
 **Build4Better — Code Sphere 3.0**
+
 - Organizer/Location: NED University.
 - Date: 31 October 2026.
 - Project: Digital Dost.
@@ -522,33 +573,39 @@ Course areas:
 - Achievement: 26th Position among 36 Participants.
 
 **Aptech Coding Competition**
+
 - Achievement: 3rd Position.
 - Year: 2026.
 - Project: NayaPay Clone.
 - Participation: Individual.
 
 **Vibe FORGETEKNOFEST 4.0**
+
 - Date: 4 December 2026.
 - Project: ONEBAG — Emergency Blood Donor Discovery Platform.
 - Team: SuperNova (Team No. 11).
 - Competition Result: Awaiting Official Announcement.
 
 ### University Exhibitions & Competitions
+
 - 2nd Position — ICT Project Exhibition, Al-Kawthar University, 2026.
 - Applied Physics Project Exhibition — Al-Kawthar University, 2026.
 - Programming Fundamentals Project Exhibition — Al-Kawthar University, 2026.
 
 ### Aptech Recognition
+
 - Student of the Month & Star of the Month — October 2026.
 - Student of the Month — February 2026.
 - Front-End AI Developer Project Exhibition — 2025.
 
 ### School & College Recognition
+
 - Patrician Award — Platinum Medal, Shield and Certificate, 2025.
 - Effort Award for Academic Progress — Beaconhouse Gulshan Primary Campus.
 - Enthusiasm Award — 2015.
 
 ### Mathematics, Language & Other Competitions
+
 - IKMC Ecolier — 4th Position, 2016.
 - IKMC Pre-Ecolier — 2014.
 - HRCA International Children's Painting & Essay Writing Competitions — 2013–2018.
@@ -560,11 +617,15 @@ Course areas:
 
 ## 🐙 GitHub Achievements
 
+<div align="center">
+
 | Achievement | Recognition | Details |
 |---|---|---|
 | Pull Shark ×2 | Bronze | Merged pull requests; 2nd and 16th milestones. |
 | Quickdraw | Unlocked | Closed an issue or pull request within five minutes. |
 | YOLO | Unlocked | Merged a pull request without code review. |
+
+</div>
 
 **Achievement Details**
 
@@ -591,6 +652,7 @@ Course areas:
 - Contributed to the planning, promotion and execution of Humor Hustle Competition — 18 June 2026.
 
 ### L.Y.N.X
+
 **Role:** Member | 2025 – Present
 
 - Participated in university-related activities and project exhibitions.
@@ -599,6 +661,8 @@ Course areas:
 ---
 
 ## 🧰 Technical Tools & Platforms
+
+<div align="center">
 
 | Category | Technologies |
 |---|---|
@@ -615,6 +679,8 @@ Course areas:
 | Documentation | Draw.io |
 | Digital Logic | NI Multisim |
 
+</div>
+
 ---
 
 ## 🌐 Languages
@@ -623,6 +689,8 @@ Course areas:
 - Urdu — Native.
 
 ---
+
+<div align="center">
 
 ## 🤝 Let's Connect
 
@@ -635,8 +703,6 @@ I am open to freelance, part-time and full-time opportunities involving software
 [![Email](https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussammalik@gmail.com)
 
 ---
-
-<div align="center">
 
 ### 📊 GitHub Statistics
 
@@ -658,4 +724,4 @@ I am open to freelance, part-time and full-time opportunities involving software
 
 © All Rights Reserved.
 
-</div>\
+</div>
