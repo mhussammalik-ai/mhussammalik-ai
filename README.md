@@ -1,59 +1,59 @@
-<div align="center">
-
 # Muhammad Hussam Malik
 
-### Senior Full-Stack Developer · Reverse Engineer · AI Engineer · UI/UX Designer · QA / Test Engineer · Project Manager
+### Senior Full-Stack Developer | AI-Assisted Developer | Reverse Engineering Specialist | UI/UX Designer | QA / Test Engineer | Project Manager
 
 📍 Karachi Division, Sindh, Pakistan  
-📞 [+92 335 8144899](tel:+923358144899) · ✉️ [hussammalikm@gmail.com](mailto:hussammalikm@gmail.com)
+📞 [+92 335 8144899](tel:+923358144899) · ✉️ [hussammalik@gmail.com](mailto:hussammalik@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-0E1420?style=for-the-badge&logo=netlify&logoColor=white)](https://brilliant-pixie-a5cf89.netlify.app/#home)
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-0E1420?style=for-the-badge&logo=netlify&logoColor=white)](https://embed-6ad4b210cd5c344b7a04f686--enchanting-tulumba-45538a.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hussam-malik-0b49b9383/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mhussammalik-ai)
-[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/em6LQj3)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1554559587686940858)
+[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://fiverr.com/s/em6LQj3)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mhussammalik-ai&label=Profile%20Views&color=22d3ee&style=for-the-badge)
 
-<sub>**Open to:** Freelance · Part-Time · Full-Time</sub>
-
-</div>
+**Availability:** Freelance · Part-Time · Full-Time Opportunities
 
 ---
 
 ## 👨‍💻 Professional Summary
 
-Multidisciplinary software development and digital technology professional with practical experience in **full-stack development**, frontend and backend engineering, **AI-assisted development**, **reverse engineering**, **UI/UX design**, software quality assurance, digital marketing, and project management.
+Multidisciplinary software development professional with practical experience in full-stack and frontend development, backend engineering, AI-assisted application development, reverse engineering, UI/UX design, software testing and project coordination.
 
-Experienced in developing business websites, institutional platforms, database-driven systems, interactive applications, website replications, AI-powered concepts, and software prototypes. Skilled in requirements analysis, frontend and backend implementation, database management, API integration, debugging, testing, deployment, and end-to-end project delivery.
+Experienced in developing responsive websites, database-driven applications, institutional platforms, REST API integrations, interactive software systems and AI-powered prototypes.
 
-Developer of **PakistanAI**, **Digital Dost**, **Saathi**, and other AI-assisted applications, with additional experience in collaborative backend development and international client projects.
+Familiar with requirements analysis, frontend and backend implementation, database management, debugging, functional testing, deployment, technical documentation and client communication.
 
-> **Research interests:** computer vision, real-time human detection, edge AI, iodine-compatible ion optics, materials science, and electric spacecraft propulsion.
+Project experience includes independently developed applications, international client websites, collaborative backend development and institutional website restructuring.
 
----
-
-## 📊 At a Glance
-
-| 🚀 Projects Built | 🎓 HP LIFE Courses | 💼 Client & Institutional Projects | 🏆 Awards & Honors |
-|:---:|:---:|:---:|:---:|
-| **60+** | **37** | **9+** | **15+** |
+**Research Interests:** Artificial Intelligence, Computer Vision, Real-Time Human Detection, Edge AI, Ion Propulsion, Ion Optics and Materials Science.
 
 ---
 
-## 🛠️ Core Technical Skills
+## 📊 Professional Overview
 
-**Languages**
+| Category | Achievement |
+|---|---:|
+| Software Projects | 60+ |
+| HP LIFE Professional Courses | 37 |
+| Client & Institutional Projects | 9+ |
+| Awards & Honors | 15+ |
+| Cisco Professional Certificates | 2 |
+| Great Learning Courses | 6 |
+| GitHub Achievements | 3 |
 
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Frontend Development**
-
+### Frontend Development
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -61,42 +61,35 @@ Developer of **PakistanAI**, **Digital Dost**, **Saathi**, and other AI-assisted
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
-**Backend Development**
-
+### Backend Development
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=61DAFB)
+![Express](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
 
-**Databases**
-
+### Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![H2](https://img.shields.io/badge/H2_Database-0000BB?style=flat-square)
-![Firebase](https://img.shields.io/badge/Firebase-a08021?style=flat-square&logo=firebase&logoColor=ffcd34)
 
-**AI, Automation & Computer Vision**
-
+### Artificial Intelligence & Computer Vision
 ![AI](https://img.shields.io/badge/AI_Development-412991?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI_Agents-6C5CE7?style=flat-square)
-![Chatbots](https://img.shields.io/badge/Chatbots-4B0082?style=flat-square)
-![YOLOv8](https://img.shields.io/badge/YOLOv8n-00FFFF?style=flat-square&logoColor=black)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square)
-![Edge AI](https://img.shields.io/badge/Edge_AI-FF6F00?style=flat-square)
-![Retell AI](https://img.shields.io/badge/Retell_AI-FF4F00?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
-![AI Image Generation](https://img.shields.io/badge/AI_Image_Generation-6C5CE7?style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8n-00FFFF?style=flat-square)
+![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=flat-square)
+![Retell AI](https://img.shields.io/badge/Retell_AI-FF4F00?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square)
+![Edge AI](https://img.shields.io/badge/Edge_AI-FF6F00?style=flat-square)
 
-**QA, Testing & Reverse Engineering**
-
-![QA Testing](https://img.shields.io/badge/QA_%26_Testing-0052CC?style=flat-square)
+### Quality Assurance & Reverse Engineering
+![QA](https://img.shields.io/badge/Quality_Assurance-0052CC?style=flat-square)
 ![Manual Testing](https://img.shields.io/badge/Manual_Testing-1565C0?style=flat-square)
 ![Functional Testing](https://img.shields.io/badge/Functional_Testing-1976D2?style=flat-square)
 ![Responsive Testing](https://img.shields.io/badge/Responsive_Testing-1E88E5?style=flat-square)
@@ -104,418 +97,547 @@ Developer of **PakistanAI**, **Digital Dost**, **Saathi**, and other AI-assisted
 ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=flat-square&logo=jasmine&logoColor=white)
 ![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-333333?style=flat-square)
 
-**Design & Marketing**
-
-![UI/UX](https://img.shields.io/badge/UI%2FUX_Design-FF61F6?style=flat-square&logo=figma&logoColor=white)
+### UI/UX, Graphic Design & Digital Marketing
+![UI/UX](https://img.shields.io/badge/UI%2FUX_Design-FF61F6?style=flat-square)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
-![Social Media](https://img.shields.io/badge/Social_Media_Management-1877F2?style=flat-square)
 
-**Tools, Deployment & Environments**
-
+### Tools & Deployment
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=apachefriends&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Multisim](https://img.shields.io/badge/NI_Multisim-00A650?style=flat-square)
-![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white)
 
 ---
 
 ## 💼 Professional Experience
 
-<details open>
-<summary><b>Senior Full-Stack Engineer</b> — Freelance / Self-Employed · <i>Dec 2025 – Present</i></summary>
+| Position | Organization | Duration |
+|---|---|---|
+| Senior Full-Stack Engineer | Freelance / Self-Employed | Dec 2025 – Present |
+| Frontend Developer | Freelance / Self-Employed | Jun 2025 – Present |
+| UI/UX Designer | Freelance / Self-Employed | Jun 2025 – Present |
+| Social Media Manager | Freelance / Self-Employed | Sep 2025 – Present |
+| Vibe Coder / AI-Assisted Developer | Independent Development | Jan 2025 – Present |
+| QA / Test Engineer and Project Manager | Freelance / Self-Employed | Dec 2025 – Present |
+| AI Graphic Designer | Freelance / Self-Employed | Sep 2026 – Present |
 
-- Develop frontend and backend functionality for websites and applications.
-- Implement server-side features, APIs, and data-processing workflows.
-- Integrate third-party services and communication systems.
-- Perform debugging, functional validation, and application maintenance.
-- Configure development environments, application settings, and deployment.
-- Convert client requirements into practical technical solutions.
+### Key Responsibilities
 
-</details>
-
-<details>
-<summary><b>Frontend Developer</b> — Freelance / Self-Employed · <i>Jun 2025 – Present</i></summary>
-
-- Develop responsive websites and interactive interfaces.
-- Use HTML5, CSS3, JavaScript, Bootstrap, and Tailwind CSS.
-- Implement navigation, layouts, and browser functionality.
-- Improve visual consistency, usability, and cross-device compatibility.
-- Contribute to institutional, commercial, and service-oriented websites.
-
-</details>
-
-<details>
-<summary><b>UI/UX Designer</b> — Freelance / Self-Employed · <i>Jun 2025 – Present</i></summary>
-
-- Design website layouts, application screens, and digital interfaces.
-- Establish visual hierarchy, consistent styling, and intuitive navigation.
-- Develop concepts for websites, dashboards, and digital products.
-- Improve accessibility, readability, and user experience.
-- Collaborate on interface design and frontend implementation.
-
-</details>
-
-<details>
-<summary><b>Senior Social Media Manager</b> — Freelance / Remote · <i>Sep 2025 – Present</i></summary>
-
-- Plan and manage social media content.
-- Create promotional graphics and digital communication materials.
-- Support branding, campaign planning, and audience engagement.
-- Maintain consistency across marketing content and platforms.
-
-</details>
-
-<details>
-<summary><b>Vibe Coder / AI-Assisted Developer</b> — Independent · <i>Jan 2025 – Present</i></summary>
-
-- Use AI-assisted workflows to prototype and develop software.
-- Convert concepts and requirements into application components.
-- Review AI-generated code for accuracy and functionality.
-- Debug, test, and refine generated implementations.
-- Explore AI development tools and prompt engineering.
-
-</details>
-
-<details>
-<summary><b>QA / Test Engineer / Project Manager</b> — Freelance · <i>Dec 2025 – Present</i></summary>
-
-- Conduct manual, functional, and responsive software testing.
-- Identify defects and validate application features.
-- Organize requirements, documentation, and development tasks.
-- Coordinate feedback, revisions, and project progress.
-- Support quality control and project delivery.
-
-</details>
-
-<details>
-<summary><b>AI Graphic Designer</b> — Freelance · <i>Sep 2026 – Present</i></summary>
-
-- Create AI-assisted visual concepts and promotional graphics.
-- Design posters, banners, and digital marketing materials.
-- Apply prompt engineering to image-generation workflows.
-- Refine AI-generated designs for branding and communication.
-
-</details>
+- Develop responsive frontend interfaces and full-stack applications.
+- Implement backend functionality, REST APIs and database integrations.
+- Use AI-assisted development tools for software prototyping and implementation.
+- Conduct manual, functional, responsive and usability testing.
+- Identify defects, debug applications and validate functionality.
+- Design digital interfaces, graphics and promotional materials.
+- Coordinate project requirements, documentation, client communication and delivery.
+- Configure hosting, deployment environments and third-party integrations.
 
 ---
 
-## 🏗️ Client & Institutional Projects
+## 🏢 Institutional Engagements & Professional Memberships
 
-| Project | Role | Year | Highlights |
-|---|---|:---:|---|
-| **Al-Kawthar University — Website Restructuring** | Student Web Developer | 2026 | Selected by the IT Department to restructure university digital platforms — layout, navigation, and responsive frontend. Delivered ahead of deadline. *Reference: Sir Sunny Maqsood.* |
-| **Midwest Supplies LLC** | Full-Stack Developer | 2026 | Industrial supply website with customer inquiry workflow; Zoho Mail + Nodemailer integration; Cloudflare deployment. |
-| **FastAPI Master** | Backend Contributor | 2026 | Office-based collaborative Python/FastAPI backend project. |
-| **University Event Management System** | Full-Stack Developer | 2026 | Spring Boot 3 + Java 21 + React + Vite + MySQL; role-based access, event workflows, QR ticketing. |
-| **International Client Portfolio & Perfume Websites** | Deployment Engineer | 2026 | Deployment, hosting configuration, and accessibility support for two international client sites. |
-| **International News API Website** | Frontend Developer | 2026 | Responsive news interface with live REST API integration. |
-| **Haul N Move — Nationwide Logistics** | Client Developer | 2026 | Logistics website — structure, navigation, responsive design, branding. |
-| **Dental Clinic Management System** | Full-Stack PHP Developer | 2026 | PHP + MySQL system for patients, doctors, appointments, treatments, and billing. |
-| **Cambridge Hospital USA** | Frontend Developer | 2025 | Responsive healthcare website — HTML5, CSS3, JavaScript. |
-| **Stationery & Printing Website** | Full-Stack Developer | 2025 | Product/service site with integrated WhatsApp ordering. |
+### HA Developers
+**Selected Team Member | 30 November 2026 – Present**
 
----
+- Participated in an interview covering technical skills, development experience and professional interests.
+- Successfully completed the selection process.
+- Received an invitation to join the organization's official team workspace.
+- Joined the professional technology and development community.
 
-## 🤖 Featured Projects
+### Al-Kawthar University — IT Department
+**Selected Website Development Contributor | July – September 2026**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Project:** University Website Restructuring  
+**Technologies:** HTML5, CSS3, JavaScript  
+**Project Supervisor:** Sir Sunny Maqsood — IT Department
 
-### 🧠 Digital Dost
-**AI · Android + Web**
-
-Digital literacy platform built for older adults and beginners. Independently developed both Android and web applications — voice- and text-based assistance with simplified navigation.
-
-`Android` `Web` `Individual Developer`
-
-<sub>📍 Build4Better — Code Sphere 3.0, NED University · Oct 31, 2026</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🤝 Saathi
-**AI-Powered Digital Literacy Platform**
-
-Simulated banking, payment, messaging, and pension apps with Guided / Try / Test learning modes. Gemini + Groq AI with provider fallback, English–Urdu–Roman Urdu voice assistance, scam detection, OTP safety warnings, Family SOS, and progress reports.
-
-`React` `Vite` `Tailwind` `Zustand` `Node.js` `Express` `Gemini` `Groq` `Web Speech API`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📱 Practice Web & Phone Simulator
-**Interactive Digital Literacy · Build4Better Code Sphere 3.0**
-
-Interactive smartphone simulator with simulated WhatsApp, Meezan Bank, Instagram, and Facebook apps. SMS scam detection, video-call practice, Urdu RTL support, multilingual narration, badges, and downloadable progress reports.
-
-`React 19` `Vite` `Tailwind` `Zustand` `Lucide` `Web Speech API`
-
-</td>
-<td width="50%" valign="top">
-
-### 🇵🇰 PakistanAI
-**Personal AI Assistant — Pakistan-Focused**
-
-AI assistant supporting English, Urdu, and Roman Urdu, with localized PKR-based responses. Focused on prompt engineering, API integration, and regional localization.
-
-`Prompt Engineering` `API Integration` `Localization`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📞 AI Calling Agent
-**CV-Focused Voice Assistant**
-
-Voice assistant concept built with Retell AI — automated calls and conversational responses covering professional experience, education, and projects.
-
-`Retell AI` `Voice Agents` `Conversational AI`
-
-</td>
-<td width="50%" valign="top">
-
-### ✍️ AI Text Checker & Enterprise Humanizer
-**Text Analysis & Humanization**
-
-Application concept for text checking, rewriting, readability scoring, and writing-quality improvement.
-
-`Text Analysis` `Rewriting` `Readability`
-
-</td>
-</tr>
-</table>
+- Selected to contribute to the university's official website restructuring project.
+- Worked on website structure, page layouts, navigation and presentation.
+- Identified website issues and communicated technical improvement recommendations.
+- Contributed to academic content organization and responsive frontend design.
+- Completed the assigned work and handed over the project ahead of the agreed deadline.
 
 ---
 
-## 📚 Project Library
+## 🏗️ Client, Institutional & Collaborative Projects
 
-<details>
-<summary><b>🌐 Web Applications</b> (16)</summary>
-
-PHP Website · My School Admission System · Student Management System · E-Commerce Website · Gym Website · Wanderlust Website · Restaurant Website · Nature Valley Cafe (Healthy Food) · Dual Interactive Page · Interactive JavaScript Playground · Professional JavaScript Demo · JavaScript Alert Projects · Alert Project · Multiplication Table · Objects & Array Project · jQuery To-Do Manager
-
-</details>
-
-<details>
-<summary><b>⚙️ Programming</b> (7)</summary>
-
-Student Grade Management System (C++) · University Scholarship Eligibility & Performance System (C++) · Bank Management System (C++) · C-Language-Project (C) · Scientific Calculator · Simple Calculator · LAB-8-12
-
-</details>
-
-<details>
-<summary><b>🎮 Games</b> (5)</summary>
-
-Code Quest RPG (C++) · RPG Battle Game · Ultimate Gaming Platform · SPIFF Ultimate · MAD DEVS Chaos Simulator
-
-</details>
-
-<details>
-<summary><b>🎨 Clones & Frontend Replications</b> (12)</summary>
-
-Personal Loan Website · Foil3 Website · Delicious Bites · Brew Haven · Green Valley · Amazon · Instagram · WhatsApp · Wikipedia · ChatGPT · OLX · Facebook Login Interface
-
-</details>
-
-<details>
-<summary><b>✨ UI/UX & Animations</b> (13)</summary>
-
-NayaPay Interface Mockup · Loan Interface Mockup · Google Meet Waiting Screen · Ultimate Professional Interactive Credit Card · Coca-Cola Bottle Animation · Basketball Animation · Car Showering Animation · Magic Handwriting · Tailwind CSS Layout Experiments · Bootstrap Layout Experiments · Interactive Web Design Experiments · Style Stories · Virat Kohli Mega Profile
-
-</details>
-
-<details>
-<summary><b>🔬 Other / Research-Oriented</b> (4)</summary>
-
-Ramadan 2026 Flipping Book — Pakistan · ION-I2 Live Assembly View · Ion Thruster Engine · GitHub-Achievements Docs
-
-</details>
+| Project | Role | Technologies |
+|---|---|---|
+| Midwest Supplies LLC | Full-Stack Developer | Node.js, Nodemailer, Zoho Mail, Cloudflare |
+| FastAPI Master | Backend Contributor | Python, FastAPI |
+| University Event Management System | Individual Full-Stack Developer | Spring Boot 3, Java 21, React, Vite, MySQL |
+| International Portfolio & Perfume Websites | Individual Client Work | Web Deployment, Hosting |
+| International News API Website | Frontend Developer | HTML, CSS, JavaScript, REST APIs |
+| Haul N Move — Nationwide Logistics | Client Developer | Web Technologies |
+| Dental Clinic Management System | Full-Stack Developer | PHP, MySQL |
+| Cambridge Hospital USA | Frontend Developer | HTML, CSS, JavaScript |
+| Stationery & Printing Website | Full-Stack Developer | HTML, CSS, JavaScript, WhatsApp Integration |
 
 ---
 
-## 🔬 Research
+## 🤖 Featured Independent Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 1. ONEBAG — Emergency Blood Donor Discovery Platform
 
-**🟡 Preparing for Publication**
+**Event:** Vibe FORGETEKNOFEST 4.0 — 4 December 2026  
+**Team:** SuperNova (Team No. 11)  
+**Technologies:** JavaScript, Vite, Node.js, Python, FastAPI, Roboflow
 
-### AI-Based Smart Camera System for Real-Time Human Detection
+- Developed an emergency blood donor discovery platform for Karachi.
+- Implemented blood-group and location-based donor filtering.
+- Developed donor registration, profiles and availability management.
+- Implemented emergency blood requests and shareable request messages.
+- Explored optional AI-assisted image detection.
+- Focused on simplifying emergency donor discovery.
 
-*Research Instructor: Miss Afsheen Babar*
+### 2. Digital Dost — Digital Literacy Application
 
-- YOLO-based real-time human detection
-- Low-light, crowded, and occlusion conditions
-- Precision, recall, mAP, inference time, and FPS evaluation
-- Edge deployment with NVIDIA Jetson Nano and TensorRT
-- Performance optimization and privacy considerations
+**Event:** Build4Better — Code Sphere 3.0, NED University  
+**Date:** 31 October 2026  
+**Development:** Individual Project  
+**Platforms:** Android and Web
 
-`Computer Vision` `Object Detection` `Edge AI`
+- Developed Android and web applications focused on digital literacy.
+- Designed accessible voice- and text-based assistance.
+- Focused on helping older adults and beginners use digital technology.
+- Implemented simplified commands and application-launching functionality.
+- Explored text-to-speech and accessible interaction workflows.
+- Independently managed development and project presentation.
+- Secured 26th position among 36 participants.
 
-</td>
-<td width="50%" valign="top">
+### 3. Saathi — AI-Powered Digital Literacy Platform
 
-**🟢 Ongoing Research**
+**Technologies:** React, Vite, Tailwind CSS, Zustand, Node.js, Express.js, Gemini API, Groq API, Web Speech API
 
-### Toward Iodine-Compatible Ion Optics
+- Developed simulated banking, payment, messaging and pension applications.
+- Implemented Guided, Try and Test learning modes.
+- Integrated Gemini and Groq APIs with provider fallback.
+- Added English, Urdu and Roman Urdu voice assistance.
+- Implemented scam detection and OTP safety warnings.
+- Developed Family SOS, achievement badges and progress reports.
+- Applied responsive design and privacy-focused simulations.
 
-*A Combined Sputtering–Chemical Corrosion Screening Framework for Gridded Ion Thruster Materials*
+**Safety:** Simulated applications do not perform real banking transactions.
 
-*Research Instructor: Sir Aleem*
+### 4. Practice Web & Phone Simulator
 
-- Material compatibility for iodine-fueled gridded ion thrusters
-- Combined sputtering + chemical corrosion screening
-- Titanium, molybdenum, tungsten, tantalum, graphite, C-C composites, SiC, graphene-coated titanium
-- Corrosion resistance, thermal stability, electrical performance, manufacturability
+**Technologies:** React 19, Vite, Tailwind CSS, Zustand, JavaScript, Web Speech API
 
-`Applied Physics` `Space Technology` `Materials Science`
+- Developed an interactive smartphone simulator for digital literacy.
+- Created simulated WhatsApp, Meezan Bank, Instagram and Facebook applications.
+- Implemented Guided, Try and Test learning modes.
+- Added SMS scam detection and video-call practice.
+- Implemented Urdu RTL support and multilingual narration.
+- Developed family progress reports, badges and lesson tracking.
+- Integrated downloadable progress reports.
 
-</td>
-</tr>
-</table>
+**Individual Contributions:** Core simulator, Coach Engine, social media simulations, Islamic banking simulation, SMS scam detection and video-call features.
 
-> ⚠️ **Research Integrity:** Both projects are ongoing and are **not** represented as confirmed published academic papers.
+**Safety:** Simulated applications do not connect to real banking or communication services.
+
+### 5. Quizify — Study Smarter, Not Harder
+
+**Technologies:** HTML5, CSS3, JavaScript ES6+, Web Crypto API, LocalStorage
+
+- Developed a browser-based study and quiz management platform.
+- Implemented local authentication and study material uploads.
+- Created interactive MCQ practice and quiz scoring.
+- Added performance history and GPA calculation.
+- Designed responsive dashboards with light and dark themes.
+
+**Implementation Status:** Working browser-based prototype. Gemini AI generation, PDF/DOCX extraction, production authentication, backend services and cloud synchronization require further integration.
+
+### 6. PakistanAI — Personal AI Assistant
+
+- Developed a Pakistan-focused personal AI assistant concept.
+- Explored English, Urdu and Roman Urdu communication.
+- Designed localized response workflows and PKR-based information handling.
+- Explored prompt engineering and AI API integration.
+
+### 7. AI Calling Agent — CV Voice Assistant
+
+**Technology:** Retell AI
+
+- Developed a CV-focused AI voice assistant concept.
+- Explored automated calling and conversational response workflows.
+- Designed interactions covering professional experience, education and projects.
+
+### 8. AI Text Checker & Enterprise Humanizer
+
+- Developed an AI text analysis and humanization application concept.
+- Explored text checking, rewriting and readability improvements.
+- Investigated writing-quality analysis and text-processing workflows.
+
+### 9. Inventory Management System
+
+**Technologies:** PHP, Laravel, SQLite, Blade Templates, HTML5, CSS3, JavaScript
+
+- Developed a Laravel-based inventory management application.
+- Implemented product CRUD functionality.
+- Created dashboard statistics for products, stock and inventory value.
+- Added product search and category filtering.
+- Implemented purchase prices, selling prices and stock monitoring.
+- Developed low-stock indicators and inventory reporting.
+
+### 10. University Event Management System
+
+**Technologies:** Spring Boot 3, Java 21, React, Vite, MySQL
+
+- Independently developed an academic event management application.
+- Implemented frontend and backend functionality.
+- Explored role-based access, event workflows and QR ticketing.
+- Integrated database-driven application components.
+
+---
+
+## 📚 Additional Project Portfolio
+
+### Web Applications & Full-Stack Development
+- Basic CRUD Application — PHP, Laravel, SQLite.
+- Student Management System.
+- My School Admission System.
+- E-Commerce Website.
+- Gym Website.
+- Wanderlust Website.
+- Restaurant Website.
+- Nature Valley Cafe.
+- PHP Website.
+- jQuery To-Do Manager.
+- Interactive JavaScript Playground.
+- Professional JavaScript Demo.
+- Multiplication Table.
+- Objects & Array Project.
+- Dual Interactive Page.
+
+### Programming Projects
+- Student Grade Management System — C++.
+- University Scholarship Eligibility & Performance System — C++.
+- Bank Management System — C++.
+- C Language Project — C.
+- Scientific Calculator.
+- Simple Calculator.
+
+### Game Development
+- Code Quest RPG — C++.
+- RPG Battle Game.
+- Ultimate Gaming Platform.
+- SPIFF Ultimate.
+- MAD DEVS Chaos Simulator.
+
+### Website Clones & Frontend Replications
+- Personal Loan Website Clone.
+- Foil3 Website Clone.
+- Delicious Bites Website Clone.
+- Brew Haven Website Clone.
+- Green Valley Website Clone.
+- Amazon Clone.
+- Instagram Clone.
+- WhatsApp Clone.
+- Wikipedia Clone.
+- ChatGPT Clone.
+- OLX Website Clone.
+- Facebook Login Interface Clone.
+
+### UI/UX Design & Frontend Experiments
+- NayaPay Interface Mockup.
+- Loan Interface Mockup.
+- Google Meet Waiting Screen.
+- Ultimate Professional Interactive Credit Card.
+- Coca-Cola Bottle Animation.
+- Basketball Animation.
+- Car Showering Animation.
+- Magic Handwriting.
+- Tailwind CSS Layout Experiments.
+- Bootstrap Layout Experiments.
+- Interactive Web Design Experiments.
+- Style Stories.
+- Virat Kohli — Complete Mega Profile.
+- Cubefolio — Interactive 3D Portfolio.
+- ClipRush — Creator Marketplace, Campaign Dashboard and Video-Clipping UI.
+- MACROBOX — Interactive Meal-Box Builder, Nutrition Calculator and E-Commerce UI.
+
+### Digital Publications
+- Ramadan 2026 Flipping Book — Pakistan.
+
+### Applied Physics & Space Technology
+- ION-I2 Live Assembly View — Group Project.
+- Ion Thruster Engine — Individual Applied Physics Project.
+
+### GitHub Documentation
+- GitHub-Achievements-main — GitHub profile achievement documentation.
+
+---
+
+## 🔬 Research & Academic Interests
+
+### Research 1: Design and Implementation of an AI-Based Smart Camera System for Real-Time Human Detection
+
+**Author:** Muhammad Hussam Malik  
+**Research Instructor:** Miss Afsheen Babar  
+**Publication Status:** Submitted to KIET Journal of Computing & Information Sciences (KJCIS) — Awaiting Editorial Decision.
+
+**Research Areas:** Artificial Intelligence, Computer Vision, Object Detection and Edge AI.
+
+- Investigates YOLO-based real-time human detection.
+- Explores YOLOv8n architecture.
+- Examines COCO Person and CrowdHuman datasets.
+- Evaluates low-light, crowded and partially occluded conditions.
+- Studies precision, recall, mAP, inference time and FPS.
+- Explores NVIDIA Jetson Nano and TensorRT deployment.
+- Investigates FP16 and INT8 model optimization.
+- Considers privacy implications and real-world deployment challenges.
+
+### Research 2: Toward Iodine-Compatible Ion Optics
+
+**Title:** A Combined Sputtering–Chemical Corrosion Screening Framework for Gridded Ion Thruster Grid Materials.
+
+**Research Instructor:** Sir Aleem  
+**Research Status:** Ongoing Research.
+
+**Research Areas:** Applied Physics, Space Technology, Ion Propulsion and Materials Science.
+
+- Explores material compatibility for iodine-fueled gridded ion thrusters.
+- Studies combined sputtering and chemical corrosion screening.
+- Investigates titanium, molybdenum, tungsten and tantalum.
+- Explores graphite, carbon-carbon composites, silicon carbide and graphene-coated titanium.
+- Examines corrosion resistance, thermal stability, electrical performance and manufacturability.
+- Investigates material-selection considerations for iodine-compatible ion optics.
+
+**Research Integrity:** The first project is awaiting an editorial decision. The second remains ongoing research. Neither is represented as a published academic paper.
 
 ---
 
 ## 🎓 Education
 
-| Institution | Program | Duration | Details |
-|---|---|---|:---:|
-| **Al-Kawthar University** | BS Computer Science (BSCS) | 2025 – 2029 | Semester 1 GPA: 2.55 · Semester 2 GPA: 2.30 · CGPA: 2.30 (62.50%) |
-| **Aptech Computer Education** | ACCP AI Professional Diploma | Jun 2025 – Jun 2029 | Six-semester professional diploma · 1st semester: **90%** |
-| **St. Patrick's College, Karachi** | Intermediate, Pre-Engineering | 2023 – 2025 | 77% (847/1100), Grade A · Patrician Platinum Shield & Letter of Recognition |
-| **St. Patrick's High School, Karachi** | Matriculation (SSC), Electronics | 2021 – 2023 | 70% (939/1350), Grade B |
-| **Beaconhouse School System** | Primary Education | 2008 – 2021 | — |
+| Institution | Qualification | Duration | Result |
+|---|---|---|---|
+| Al-Kawthar University | BS Computer Science | 2025–2029 | CGPA 2.30 |
+| Aptech Pakistan | ACCP AI Professional Diploma | 2025–2029 | Sem 1: 90%, Sem 2: 82.5% |
+| St. Patrick's College | Intermediate — Pre-Engineering | 2023–2025 | 847/1100 · 77% · A |
+| St. Patrick's High School | SSC — Electronics | 2021–2023 | 939/1350 · 70% · B |
+| Beaconhouse School System | Primary Education | 2008–2021 | — |
+
+**Al-Kawthar University Academic Record**
+- Semester 1 GPA: 2.55
+- Semester 2 GPA: 2.30
+- Overall CGPA: 2.30
+- Overall Percentage: 62.50%
+
+**Aptech ACCP AI Diploma**
+- Six-semester professional diploma.
+- Semester 1 Result: 90%.
+- Semester 2 Result: 82.5%.
 
 ---
 
-## 🏆 Awards, Honors & Certifications
+## 📜 Certifications & Professional Development
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Cisco Networking Academy
 
-### 🥇 Competitions
-- **Build for Better — Code Sphere 3.0** · NED University (Oct 31, 2026) — Individual developer, *Digital Dost*
-- **3rd Position — Coding Competition** · Aptech (2026) — NayaPay clone
-- **4th Position — Coding Competition** · Al-Kawthar University (2026)
-- **2nd Position — ICT Project Exhibition** · Al-Kawthar University (2026)
+**Completed Professional Certificates**
 
-### 🎓 Exhibitions
-- Applied Physics Project Exhibition · Al-Kawthar (2026)
-- Programming Fundamentals Project Exhibition · Al-Kawthar (2026)
-- Front-End AI Developer Project Exhibition · Aptech (2025)
+| Certificate | Completion Date | Duration |
+|---|---|---:|
+| Prompt Like an Engineer | 4 December 2026 | 9 Hours |
+| Core Generative AI Skills | 22 November 2026 | 7 Hours |
 
-</td>
-<td width="50%" valign="top">
+**Total:** 2 Completed Certificates · 16 Training Hours.
 
-### ⭐ Academic Recognition
-- **Student of the Month & Star of the Month** · Aptech (Oct 2026)
-- **Student of the Month** · Aptech (Feb 2026)
-- **Patrician Award** — Platinum Medal, Shield & Certificate · St. Patrick's College (2025)
-- **Effort Award for Academic Progress** · Beaconhouse
-- **Enthusiasm Award** (2015)
+Additional course areas:
+- Introduction to Modern AI.
+- Optimizing Generative AI.
+- AI Power User Launchpad.
+- Build Your Resume with AI.
+- Find Insights with AI.
+- Digital Safety & Security Awareness.
+- Introduction to Cybersecurity.
 
-### 🧮 Other
-- IKMC Ecolier — **4th Position** (2016)
-- IKMC Pre-Ecolier (2014)
-- HRCA International Painting & Essay Competitions (2013–2018)
-- WWF Spallation Competition (2016–2018)
-- English Linguistic Quiz — Participation (2023–24) & Appreciation (2024–25)
+### HP LIFE — 37 Professional Courses
 
-</td>
-</tr>
-</table>
+**Year:** 2026
 
-### 📜 Certifications
+Course areas:
+- Artificial Intelligence.
+- Data Science.
+- Cybersecurity.
+- Digital Business.
+- Finance.
+- Marketing.
+- Communication.
+- Leadership.
+- Career Development.
 
-| Provider | Details | Year |
-|---|---|:---:|
-| **HP LIFE** | 37 professional courses — AI, Data Science, Cybersecurity, Digital Business, Finance, Marketing, Communication, Leadership, Career Development | 2026 |
-| **Great Learning** | 6 courses — Intro to DevOps, OOP in C++, C++ Tutorial, Dev C++ Tutorial, OOP in Python, Intro to Claude Opus | — |
-| **OPEN MOOC Network** | English for Business and Entrepreneurship | 2025 |
-| **Aptech** | ACCP AI Professional Diploma (6 semesters) | 2025–2029 |
-| **Workshops** | Public Speaking Workshop · Debate Competition (Aptech) | 2026 |
+### Great Learning — 6 Courses
 
-### 🐙 GitHub Achievements
+- Introduction to DevOps.
+- OOP Concepts in C++.
+- C++ Tutorial.
+- Dev C++ Tutorial.
+- OOP in Python.
+- Introduction to Claude Opus.
 
-| Badge | Reason |
-|---|---|
-| **Pull Shark ×2 — Bronze** | Merged pull requests (2nd & 16th milestones) |
-| **Quickdraw** | Closed an issue/PR within 5 minutes — Oct 27, 2026 |
-| **YOLO** | Merged a PR without code review — `C-language-project` #1, May 14, 2025 |
+### OPEN MOOC Network
+- English for Business and Entrepreneurship — 2025.
+
+### Workshops & Additional Development
+- Public Speaking Workshop — 2026.
+- Debate Competition — Aptech Computer Education, 2026.
+- AI for Beginners: Prompt Engineering — Aptech Institute, 2026.
 
 ---
 
-## 🚀 Leadership & Extracurricular
+## 🏆 Awards, Honors & Competition Results
 
-**President · Writer · Student Media Manager · AI Graphic Designer**  
-**Tech & Innovation Society — Al-Kawthar University** · *Sep 2025 – Oct 2026*
+### Coding Competitions
+
+**Build4Better — Code Sphere 3.0**
+- Organizer/Location: NED University.
+- Date: 31 October 2026.
+- Project: Digital Dost.
+- Participation: Individual Developer.
+- Achievement: 26th Position among 36 Participants.
+
+**Aptech Coding Competition**
+- Achievement: 3rd Position.
+- Year: 2026.
+- Project: NayaPay Clone.
+- Participation: Individual.
+
+**Vibe FORGETEKNOFEST 4.0**
+- Date: 4 December 2026.
+- Project: ONEBAG — Emergency Blood Donor Discovery Platform.
+- Team: SuperNova (Team No. 11).
+- Competition Result: Awaiting Official Announcement.
+
+### University Exhibitions & Competitions
+- 2nd Position — ICT Project Exhibition, Al-Kawthar University, 2026.
+- Applied Physics Project Exhibition — Al-Kawthar University, 2026.
+- Programming Fundamentals Project Exhibition — Al-Kawthar University, 2026.
+
+### Aptech Recognition
+- Student of the Month & Star of the Month — October 2026.
+- Student of the Month — February 2026.
+- Front-End AI Developer Project Exhibition — 2025.
+
+### School & College Recognition
+- Patrician Award — Platinum Medal, Shield and Certificate, 2025.
+- Effort Award for Academic Progress — Beaconhouse Gulshan Primary Campus.
+- Enthusiasm Award — 2015.
+
+### Mathematics, Language & Other Competitions
+- IKMC Ecolier — 4th Position, 2016.
+- IKMC Pre-Ecolier — 2014.
+- HRCA International Children's Painting & Essay Writing Competitions — 2013–2018.
+- WWF Spallation Competition — 2016–2018.
+- English Linguistic Quiz — Participation Certificate, 2023–2024.
+- English Linguistic Quiz — Student Appreciation Certificate, 2024–2025.
+
+---
+
+## 🐙 GitHub Achievements
+
+| Achievement | Recognition | Details |
+|---|---|---|
+| Pull Shark ×2 | Bronze | Merged pull requests; 2nd and 16th milestones. |
+| Quickdraw | Unlocked | Closed an issue or pull request within five minutes. |
+| YOLO | Unlocked | Merged a pull request without code review. |
+
+**Achievement Details**
+
+- **Pull Shark ×2:** Recognition for successfully merged pull requests.
+- **Quickdraw:** Unlocked on 27 October 2026.
+- **YOLO:** Unlocked on 14 May 2025.
+- **YOLO Repository:** C-language-project.
+- **Pull Request:** #1.
+
+---
+
+## 🚀 Leadership & Extracurricular Activities
+
+### Tech & Innovation Society — Al-Kawthar University
+
+**Roles:** President · Writer · Student Media Manager · AI Graphic Designer  
+**Duration:** September 2025 – October 2026
 
 - Led society activities and organizational coordination as President.
-- Prepared written content, student announcements, and official communications.
-- Designed event posters, promotional banners, certificates, and AI-generated graphics.
-- Managed student media, society branding, and digital campaigns.
-- Supported technology, innovation, and student engagement initiatives.
-- Contributed to planning, promotion, and execution of **Humor Hustle** (June 18, 2026).
+- Prepared written content, student announcements and official communications.
+- Designed event posters, promotional banners, certificates and AI-generated graphics.
+- Managed student media, society branding and digital campaigns.
+- Supported technology, innovation and student engagement initiatives.
+- Contributed to the planning, promotion and execution of Humor Hustle Competition — 18 June 2026.
 
-**Member — L.Y.N.X** · *2025 – Present*
+### L.Y.N.X
+**Role:** Member | 2025 – Present
+
+- Participated in university-related activities and project exhibitions.
+- Maintained involvement in student activities and institutional initiatives.
+
+---
+
+## 🧰 Technical Tools & Platforms
+
+| Category | Technologies |
+|---|---|
+| Development Environments | Visual Studio Code, Dev-C++, Apache, XAMPP, npm |
+| Programming | C, C++, Java 21, JavaScript, PHP |
+| Frontend | React, Vite, Bootstrap, Tailwind CSS, jQuery, Three.js |
+| Backend | Node.js, FastAPI, Laravel, Spring Boot |
+| Databases | MySQL, MongoDB, SQLite, H2 |
+| AI & Computer Vision | Gemini, Groq, Roboflow, Retell AI, YOLOv8n |
+| Version Control | Git, GitHub |
+| Deployment | Docker, Netlify, Cloudflare, Vercel |
+| Design | Canva, AI Image Generation, AI Graphic Design |
+| Communication | Zoho Mail, Nodemailer, WhatsApp Integration |
+| Documentation | Draw.io |
+| Digital Logic | NI Multisim |
 
 ---
 
 ## 🌐 Languages
 
-![English](https://img.shields.io/badge/English-Professional-0A66C2?style=flat-square)
-![Urdu](https://img.shields.io/badge/Urdu-Native-1DBF73?style=flat-square)
+- English — Professional.
+- Urdu — Native.
 
 ---
 
-## 📊 GitHub Stats
+## 🤝 Let's Connect
+
+I am open to freelance, part-time and full-time opportunities involving software development, AI-assisted applications, frontend and backend engineering, UI/UX design, quality assurance and technology projects.
+
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-0E1420?style=for-the-badge&logo=netlify&logoColor=white)](https://embed-6ad4b210cd5c344b7a04f686--enchanting-tulumba-45538a.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hussam-malik-0b49b9383/)
+[![GitHub](https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mhussammalik-ai)
+[![Fiverr](https://img.shields.io/badge/Hire_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://fiverr.com/s/em6LQj3)
+[![Email](https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussammalik@gmail.com)
+
+---
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mhussammalik-ai&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhussammalik-ai&theme=dark&hide_border=false&layout=compact&langs_count=8" alt="Top Languages" />
+### 📊 GitHub Statistics
 
-<br/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mhussammalik-ai&theme=dark&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Statistics" />
 
-<img src="https://streak-stats.demolab.com/?user=mhussammalik-ai&theme=dark&hide_border=false" alt="GitHub Streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhussammalik-ai&theme=dark&hide_border=false&layout=compact&langs_count=8" alt="Most Used Languages" />
 
-<br/>
+<img src="https://streak-stats.demolab.com/?user=mhussammalik-ai&theme=dark&hide_border=false" alt="GitHub Contribution Streak" />
 
 <img src="https://github-profile-trophy.vercel.app/?username=mhussammalik-ai&theme=dark&no-frame=false&margin-w=8&row=1" alt="GitHub Trophies" />
 
-</div>
-
 ---
 
-<div align="center">
-
-### 🤝 Let's Connect
-
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-0E1420?style=for-the-badge&logo=netlify&logoColor=white)](https://brilliant-pixie-a5cf89.netlify.app/#home)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hussam-malik-0b49b9383/)
-[![Email](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussammalikm@gmail.com)
-[![Fiverr](https://img.shields.io/badge/Hire_on_Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/em6LQj3)
-
-<br/>
+### Beyond the Boundaries
 
 *"Building practical, AI-assisted solutions for real-world problems."*
 
-<sub>© Muhammad Hussam Malik — All rights reserved.</sub>
+**Muhammad Hussam Malik**
+
+© All Rights Reserved.
 
 </div>
